@@ -1,4 +1,4 @@
-#Notes on locking on Linux
+# Notes on locking on Linux
 
 Might have race conditions :(
 
